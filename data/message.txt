@@ -1,0 +1,16 @@
+Cyber security is the practice of protecting systems, networks, and
+programs from digital attacks. These cyberattacks are usually aimed at
+accessing, changing, or destroying sensitive information, extorting money
+from users, or interrupting normal business processes. Python is a powerful
+tool in the field of cyber security. It is widely used for penetration
+testing, malware analysis, cryptography, network scanning, and reverse
+engineering of software.
+
+This laboratory work creates a program that encrypts and decrypts text
+messages stored in files. The program implements three well known ciphers:
+the classical Caesar cipher, the polyalphabetic Vigenere cipher, and the
+modern symmetric AES standard. It also implements cryptanalysis attacks
+against these ciphers. The attacker does not know the key and must recover
+the plaintext from the ciphertext. Frequency analysis, brute force search,
+and the index of coincidence are the main statistical tools of cryptanalysis.
+Every algorithm was verified by automated unit tests before this run.

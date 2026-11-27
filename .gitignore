@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Poetry
+dist/
+build/
+
+# OS
+.DS_Store
+
+# report build artifacts (keep the .docx)
+report/*.pdf

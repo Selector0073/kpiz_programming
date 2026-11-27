@@ -1,0 +1,26 @@
+[project]
+name = "kpiz-programming"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Selector0073",email = "97699633+Selector0073@users.noreply.github.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pycryptodome (>=4.6.0,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "python-docx (>=1.2.0,<2.0.0)"
+]
